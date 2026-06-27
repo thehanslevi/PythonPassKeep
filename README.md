@@ -17,13 +17,13 @@ python -m pip install --upgrade pip
 pip3 install tkinter
 pip3 install base64
 pip3 install hashlib
-pip3 install pycrypttodome
+pip3 install pycryptodomex
 ```
 To install on modules/Linux (Debian 10 at least):
 ```bash
 sudo apt-get install python3-tk
 pip3 install pybase64
-pip3 isntall pycryptodomex
+pip3 install pycryptodomex
 ```
 
 ![picture alt](https://github.com/rubysash/PythonPassKeep/blob/main/pythonpasskeep.png?raw=true)
